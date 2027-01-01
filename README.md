@@ -14,12 +14,12 @@ Two open-source desktop apps, with full documentation and demo data:
 - **Thermal Profile Suite**: simulates the temperature of a circuit board through every zone of a wave soldering machine.
 - **Solder Bath Tracking**: reads lab reports from PDF and checks every solder bath against its limits.
 
-`JavaScript` `Electron` `heat transfer` `simulation` → [actia-internship-apps](https://github.com/l2iyt04-ux/actia-internship-apps)
+`JavaScript` `Electron` `heat transfer` `simulation` → [actia-internship-apps](https://github.com/louay-karaoud/actia-internship-apps)
 
 ### ♻️ EcoCity Online, a multiplayer recycling game (Tunisie Telecom hackathon, November 2026)
 A 4-player mobile game made with my team during the hackathon: race through a 3D Monastir to collect litter on the streets and at sea, sort it, then recycle it in a factory.
 
-`Godot 4` `GDScript` `Android` `multiplayer` `Cloudflare Workers` → [EcoCity-Online](https://github.com/l2iyt04-ux/EcoCity-Online)
+`Godot 4` `GDScript` `Android` `multiplayer` `Cloudflare Workers` → [EcoCity-Online](https://github.com/louay-karaoud/EcoCity-Online)
 
 ### 🌐 IEEE ENIM Student Branch website (December 2026)
 The website of our IEEE student branch, which I built as its webmaster.
