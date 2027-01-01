@@ -32,5 +32,3 @@ The website of our IEEE student branch, which I built as its webmaster.
 
 **Engineering:** Ansys Fluent · EES · MATLAB · Excel
 **Code:** Python · JavaScript · HTML/CSS · Godot (GDScript) · LaTeX
-
-**Languages:** Arabic (native) · French (C1) · English (C1)
