@@ -21,11 +21,6 @@ A 4-player mobile game made with my team during the hackathon: race through a 3D
 
 `Godot 4` `GDScript` `Android` `multiplayer` `Cloudflare Workers` → [EcoCity-Online](https://github.com/louay-karaoud/EcoCity-Online)
 
-### 🌐 IEEE ENIM Student Branch website (December 2026)
-The website of our IEEE student branch, which I built as its webmaster.
-
-`HTML` `CSS` `JavaScript` → [live site](https://ieee-enim-sb-draft.vercel.app)
-
 ---
 
 ## Tools
