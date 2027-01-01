@@ -16,10 +16,10 @@ Two desktop apps for the wave soldering line of an electronics manufacturer:
 
 `JavaScript` `Electron` `Chart.js` `heat transfer` → [actia-internship-apps](https://github.com/l2iyt04-ux/actia-internship-apps)
 
-### ♻️ EcoCity, a recycling game set in Monastir (hackathon, November 2026)
-A mobile game made with my team during the Tunisie Telecom hackathon: clean up real places in Monastir, sort the litter and recycle it to bring the city's colours back. English, French and Arabic.
+### ♻️ EcoCity Online, a multiplayer recycling game (Tunisie Telecom hackathon, November 2026)
+A 4-player mobile game made with my team during the hackathon: race through a 3D Monastir to collect litter on the streets and at sea, sort it, then recycle it in a factory.
 
-`Godot 4` `GDScript` `Android` → [EcoCity](https://github.com/l2iyt04-ux/EcoCity-Hackathon)
+`Godot 4` `GDScript` `Android` `multiplayer` `Cloudflare Workers` → [EcoCity-Online](https://github.com/l2iyt04-ux/EcoCity-Online)
 
 ### 🌐 IEEE ENIM Student Branch website (December 2026)
 The website of our IEEE student branch, which I built as its webmaster.
