@@ -9,12 +9,12 @@ I'm into heat transfer, simulation and building digital tools that engineers act
 
 ## Projects
 
-### 🔥 Internship apps, CIPI ACTIA (July 2026)
-Two desktop apps for the wave soldering line of an electronics manufacturer:
-- **Thermal Profile Suite**: simulates the temperature of a circuit board through every zone of the wave soldering machine, with PDF reports.
-- **Solder Bath Tracking**: imports lab analysis PDFs and checks every solder bath against its limits, with a dashboard and alerts.
+### 🔥 Wave soldering tools, internship at CIPI ACTIA (July 2026)
+Two open-source desktop apps, with full documentation and demo data:
+- **Thermal Profile Suite**: simulates the temperature of a circuit board through every zone of a wave soldering machine.
+- **Solder Bath Tracking**: reads lab reports from PDF and checks every solder bath against its limits.
 
-`JavaScript` `Electron` `Chart.js` `heat transfer` → [actia-internship-apps](https://github.com/l2iyt04-ux/actia-internship-apps)
+`JavaScript` `Electron` `heat transfer` `simulation` → [actia-internship-apps](https://github.com/l2iyt04-ux/actia-internship-apps)
 
 ### ♻️ EcoCity Online, a multiplayer recycling game (Tunisie Telecom hackathon, November 2026)
 A 4-player mobile game made with my team during the hackathon: race through a 3D Monastir to collect litter on the streets and at sea, sort it, then recycle it in a factory.
